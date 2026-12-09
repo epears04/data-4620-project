@@ -4,3 +4,4 @@ Image
 scikit-learn
 torchvision
 tqdm
+matplotlib
