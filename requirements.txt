@@ -1,7 +1,8 @@
 torch
-np
-Image
+numpy
+Pillow
 scikit-learn
+
 torchvision
 tqdm
 matplotlib

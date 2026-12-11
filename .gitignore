@@ -12,3 +12,6 @@
 /.venv
 /.tools
 /.DS_Store
+# Trained model artifacts can be large and are stored locally.
+/saved_models/
+__pycache__/
