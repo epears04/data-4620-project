@@ -1,0 +1,4 @@
+split,images,empty,occupied
+train,94493,46877,47616
+val,18647,5232,13415
+test,31825,13549,18276

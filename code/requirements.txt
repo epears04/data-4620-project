@@ -1,8 +1,10 @@
 torch
 numpy
 Pillow
-scikit-learn
+scikit-learn==1.9.1
 
 torchvision
 tqdm
 matplotlib
+joblib
+pandas

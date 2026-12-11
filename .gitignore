@@ -11,7 +11,19 @@
 /splits
 /.venv
 /.tools
-/.DS_Store
+.DS_Store
 # Trained model artifacts can be large and are stored locally.
 /saved_models/
 __pycache__/
+
+# Scratch data, old checkpoints, notes, and earlier exploratory outputs.
+/scratch/
+
+# Keep large model artifacts and optional training data local after the move.
+/code/saved_models/
+/code/CNR-EXT-Patches-150x150/
+/code/splits/
+/code/PATCHES/
+/code/LABELS/
+/code/CNRPark/
+/code/CNRPark+EXT.csv
